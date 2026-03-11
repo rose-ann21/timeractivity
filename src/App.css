@@ -1,0 +1,171 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header stays aligned to the left of the container */
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-align: left;
+  width: 100%;
+}
+
+/* CREATE TIMER CARD - Centered using margin auto */
+.createCard {
+  background: white;
+  padding: 25px;
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eee;
+  
+  /* Centering Logic */
+  margin: 0 auto 50px auto; 
+  text-align: left;
+}
+
+/* TIMER GRID */
+.timerGrid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center; /* Centers the actual timer cards below */
+  width: 100%;
+  border-top: 1px solid #eee;
+  padding-top: 40px;
+}
+
+.createCard h2 {
+  margin-top: 0;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.createCard label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.createCard input,
+.createCard textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.createCard textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* BUTTONS */
+.formButtons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.saveBtn {
+  background: #76af8d; /* Muted green from image */
+  color: white;
+}
+
+.clearBtn {
+  background: white;
+  border: 1px solid #ddd;
+  color: #444;
+}
+
+/* TIMER GRID */
+.timerGrid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  border-top: 1px solid #eee;
+  padding-top: 40px;
+}
+
+/* TIMER CARD */
+.timerCard {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  width: 200px;
+  text-align: center;
+  border: 1px solid #eee;
+}
+
+.timerCard h2 {
+  font-size: 38px;
+  margin: 10px 0;
+  font-weight: 700;
+}
+
+.timerCard .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.action-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  border: 1px solid #ddd;
+}
+
+.playBtn { background: #064e3b; color: white; }
+.pauseBtn { background: #ca8a04; color: white; }
+.stopBtn { background: #dc2626; color: white; }
+.deleteBtn { background: white; color: #555; }
+
+/* DESCRIPTION BOX */
+.desc {
+  border: 1px dotted #ccc;
+  padding: 10px;
+  font-size: 13px;
+  color: #666;
+  text-align: left;
+  margin-bottom: 10px;
+  min-height: 15px;
+}
+
+.status {
+  font-size: 12px;
+  color: #999;
+}
